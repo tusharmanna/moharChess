@@ -112,6 +112,86 @@ export default function AboutUs() {
             </div>
           </div>
 
+          {/* Meet Our Team */}
+          <section aria-labelledby="meet-our-team-heading" className="mt-16">
+            <div className="text-center mb-10">
+              <h2 id="meet-our-team-heading" className="text-3xl lg:text-4xl font-bold text-teal-800 mb-4">
+                Meet Our Team
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Dedicated professionals passionate about helping every student grow through chess.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {/* Venkata Pullabhotla */}
+              <article className="bg-gray-50 rounded-xl border border-gray-200 p-6 flex flex-col">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-teal-800 text-white flex items-center justify-center text-xl font-bold">
+                    VP
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-teal-800">Venkata Pullabhotla</h3>
+                    <p className="text-orange-400 font-semibold text-sm">
+                      USCF Candidate Master | Chess Instructor
+                    </p>
+                  </div>
+                </div>
+                <div className="space-y-3 text-gray-700 text-sm leading-relaxed">
+                  <p>
+                    Venkata is an accomplished chess player with a current USCF rating of 2075 and a peak rating of 2190, ranking in the 99th percentile nationally. He has consistently ranked among the top 50 players in his age group in the United States over the past eight years.
+                  </p>
+                  <p>
+                    With nearly a decade of coaching experience, he has served as Head Coach at Complete Chess, taught at several Houston-area schools and raised over $9,000 for charity through chess camps.
+                  </p>
+                  <p>
+                    A senior pre-med student at Rice University, Venkata serves as Vice President of the Rice Undergraduate Chess Club, a member of the US Chess Senior Committee, Co-founder of the Pathways Youth Committee, and Assistant Vice President of the Texas Chess Association.
+                  </p>
+                  <p>
+                    He is passionate about developing young chess players through strategic thinking, discipline, confidence and a lifelong love for the game.
+                  </p>
+                </div>
+              </article>
+
+              {/* Varsha Chintal */}
+              <article className="bg-gray-50 rounded-xl border border-gray-200 p-6 flex flex-col">
+                <div className="flex items-center gap-4 mb-4">
+                  <div className="flex-shrink-0 w-16 h-16 rounded-full bg-orange-400 text-white flex items-center justify-center text-xl font-bold">
+                    VC
+                  </div>
+                  <div>
+                    <h3 className="text-xl font-bold text-teal-800">Varsha Chintal</h3>
+                    <p className="text-orange-400 font-semibold text-sm">
+                      Academy Administrator
+                    </p>
+                  </div>
+                </div>
+                <div className="space-y-3 text-gray-700 text-sm leading-relaxed">
+                  <p>
+                    Varsha oversees the administrative operations of Mohar Chess Academy, ensuring a smooth and welcoming experience for students, parents and coaches.
+                  </p>
+                  <div>
+                    <p className="font-semibold text-gray-800 mb-1">Key Responsibilities:</p>
+                    <ul className="list-disc pl-5 space-y-1">
+                      <li>Student enrollment and registration</li>
+                      <li>Class scheduling and attendance management</li>
+                      <li>Parent communication and support</li>
+                      <li>Fee collection and payment tracking</li>
+                      <li>Coordination with coaches and instructors</li>
+                      <li>Tournament, workshop and camp registrations</li>
+                      <li>Membership management</li>
+                      <li>Academy event coordination</li>
+                      <li>Day-to-day administrative operations</li>
+                    </ul>
+                  </div>
+                  <p>
+                    With her warm, approachable nature and dedication, Varsha strives to make every student and parent feel welcomed, supported and valued as part of the Mohar Chess family.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
           {/* Call to Action Bar */}
           <div className="mt-12">
             <div className="bg-orange-500 text-white text-center py-4 px-8 rounded-lg">
